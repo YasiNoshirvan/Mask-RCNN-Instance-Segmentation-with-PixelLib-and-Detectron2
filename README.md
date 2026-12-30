@@ -46,7 +46,7 @@ The model predicts separate colored masks for visible objects such as dogs, cars
 
 ### 🎥 Video example
 
-- **Input:** [`Inputs/test_vid2.mp4`](Inputs/test_vid2.mp4)
+- **Input:** [`Inputs/test_vid2.mp4`](Inputs/test_vid.mp4)
 - **Segmented output:** [`Outputs/seg_video.mp4`](Outputs/seg_video.mp4)
 
 The output video is included so the results can be inspected without running the code.
@@ -86,11 +86,9 @@ Instance-Segmentation/
 │   ├── dogs_n_cars.jpg
 │   ├── 9247489789_132c0d534a_z.jpg
 │   ├── test_vid.mp4
-│   └── test_vid2.mp4
 └── Outputs/
     ├── instance_dogs_n_cars.jpg
     ├── seg_video.mp4
-    └── test_vid.mp4
 ```
 
 ## ⚙️ Getting started

@@ -13,6 +13,16 @@
 
 </div>
 
+## 📸 Before & After — Real Project Output
+
+Below is a comparison made from the **original input image and actual segmentation output** included in this project. The right-hand image shows predicted instance masks and object labels.
+
+<div align="center">
+  <img src="assets/comparison_preview.jpg" alt="Before and after: original street image on the left and Mask R-CNN instance segmentation result on the right" width="900">
+  <br>
+  <sub>⬅️ Original image &nbsp; | &nbsp; 🎭 Instance segmentation output ➡️</sub>
+</div>
+
 ## 📌 About the project
 
 **Instance segmentation** identifies individual objects in an image and assigns a pixel-level mask to each detected object. Unlike a bounding box, the segmentation mask follows the object's estimated shape.
@@ -26,11 +36,11 @@ The goal is to practice working with segmentation models and visualize their pre
 
 ## 🖼️ Example: input vs. segmented output
 
-The images below are **actual files included in this repository**.
+The images below are **actual files from the project**, and are displayed directly in this README (not just linked).
 
 | Original image | Instance segmentation result |
 |:---:|:---:|
-| <img src="Inputs/dogs_n_cars.jpg" width="390" alt="Original image of dogs, cars, and pedestrians"> | <img src="Outputs/instance_dogs_n_cars.jpg" width="390" alt="PixelLib instance segmentation output with colored object masks"> |
+| <img src="./Inputs/dogs_n_cars.jpg" width="390" alt="Original image of dogs, cars, and pedestrians"> | <img src="./Outputs/instance_dogs_n_cars.jpg" width="390" alt="PixelLib instance segmentation output with colored object masks"> |
 
 The model predicts separate colored masks for visible objects such as dogs, cars, and people. Results depend on image quality and the pre-trained model.
 
@@ -69,6 +79,8 @@ Instance-Segmentation/
 ├── Instance_segmentation_Mask_RCNN_pixellib.py
 ├── Instance_segmentation_Detectron2.ipynb
 ├── requirements.txt
+├── assets/
+│   └── comparison_preview.jpg
 ├── balloon_dataset.zip
 ├── Inputs/
 │   ├── dogs_n_cars.jpg

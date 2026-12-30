@@ -133,14 +133,7 @@ python Instance_segmentation_Mask_RCNN_pixellib.py
 - **PixelLib / TensorFlow** — image and video inference
 - **Detectron2 / PyTorch** — pre-trained inference and custom dataset fine-tuning
 - **Google Colab** — notebook experiments
-
-## ⚠️ Limitations
-
-- This is a **learning and experimentation project**, not a production-ready segmentation system.
-- The PixelLib script relies on a separately downloaded model file and a compatible software environment.
-- The Detectron2 notebook uses legacy dependency commands and needs small corrections to run on newer Colab environments.
-- Model accuracy has **not** been benchmarked in this repository; the included images and videos are qualitative examples.
-
+- 
 ## 📚 References
 
 - [Detectron2 — official repository](https://github.com/facebookresearch/detectron2)
